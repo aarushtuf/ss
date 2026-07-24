@@ -1,0 +1,217 @@
+/* Make every element size in a simple and predictable way */
+* {
+    box-sizing: border-box;
+}
+
+/* Set up some colors we can reuse in the design */
+:root {
+    color-scheme: dark;
+    --bg-start: #071c2d;
+    --bg-end: #245b78;
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --card-text: #11324d;
+    --border-color: rgba(17, 50, 77, 0.12);
+    --shadow: 0 20px 50px rgba(2, 18, 32, 0.18);
+}
+
+/* Style the whole page background and center the content */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
+    color: #f8fbff;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.page-content {
+    width: 100%;
+    max-width: 920px;
+    display: grid;
+    gap: 20px;
+}
+
+/* Give each section a card-like look */
+.hero-card,
+.panel,
+.counter-panel {
+    background: var(--card-bg);
+    color: var(--card-text);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+}
+
+.hero-card {
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #4d7a96;
+}
+
+h1 {
+    margin: 0 0 12px;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+
+.subtitle {
+    margin: 0 auto 18px;
+    max-width: 680px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #4b637a;
+}
+
+.action-row,
+.counter-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.panel-header {
+    margin-bottom: 16px;
+}
+
+.panel-header h2,
+.counter-panel h2 {
+    margin: 0 0 6px;
+    font-size: 1.3rem;
+}
+
+.panel-header p,
+.counter-panel p {
+    margin: 0;
+    color: #5f748a;
+    line-height: 1.6;
+}
+
+.container2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 0 4px;
+}
+
+/* Style the text box so it looks neat and easy to use */
+#smallInput {
+    flex: 1 1 260px;
+    min-width: 220px;
+    max-width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: 1px solid #d7e3ed;
+    background: #f7fbff;
+    color: #17334d;
+    outline: none;
+}
+
+#smallInput::placeholder {
+    color: #7f94a3;
+}
+
+#smallOutput {
+    width: 100%;
+    margin-top: 8px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0f2a5c;
+    min-height: 1.5rem;
+    text-align: center;
+}
+
+/* Make all buttons look clean and easy to click */
+.btn,
+#smallBtn,
+#bgBtn,
+#counterBtn,
+#resetBtn,
+#pageResetBtn {
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    font-weight: 600;
+}
+
+.btn:hover,
+#smallBtn:hover,
+#bgBtn:hover,
+#counterBtn:hover,
+#resetBtn:hover,
+#pageResetBtn:hover {
+    transform: translateY(-2px);
+}
+
+.btn {
+    background: linear-gradient(135deg, #2a7de1, #175fbe);
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 1rem;
+    box-shadow: 0 10px 20px rgba(23, 95, 190, 0.2);
+}
+
+#bgBtn {
+    background: linear-gradient(135deg, #1f6f73, #2d9c92);
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 1rem;
+    box-shadow: 0 10px 20px rgba(31, 111, 115, 0.2);
+}
+
+#smallBtn {
+    background: linear-gradient(135deg, #ff7a59, #e85b3f);
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-size: 1rem;
+    box-shadow: 0 10px 18px rgba(232, 91, 63, 0.2);
+}
+
+#counterBtn {
+    background: linear-gradient(135deg, #6b4df2, #4a2cdb);
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-size: 1rem;
+    box-shadow: 0 10px 18px rgba(74, 44, 219, 0.2);
+}
+
+#resetBtn {
+    background: linear-gradient(135deg, #ff9f43, #f17116);
+    padding: 13px 22px;
+    border-radius: 999px;
+    font-size: 1rem;
+    box-shadow: 0 10px 18px rgba(241, 113, 22, 0.2);
+}
+
+#pageResetBtn {
+    background: linear-gradient(135deg, #64748b, #475569);
+    padding: 14px 24px;
+    border-radius: 999px;
+    font-size: 1rem;
+    box-shadow: 0 10px 20px rgba(71, 85, 105, 0.2);
+}
+
+#counterOutput {
+    margin-top: 14px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #23415a;
+    text-align: center;
+}
+

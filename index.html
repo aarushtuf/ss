@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <title>Interactive UI Studio</title>
+  </head>
+  <body>
+    <!-- Main page container -->
+    <main class="page-content">
+      <!-- Top section with the title and main buttons -->
+      <section class="hero-card">
+        <p class="eyebrow">Interactive Web Demo</p>
+        <h1>Creative UI Controls</h1>
+        <p class="subtitle">A polished collection of simple interactive elements designed with a cleaner, more professional feel.</p>
+        <div class="action-row">
+          <button class="btn">Change Title</button>
+          <button id="bgBtn">Shuffle Background</button>
+          <button id="pageResetBtn">Reset Page</button>
+        </div>
+      </section>
+
+      <!-- Section for the text scrambler -->
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Text Scrambler</h2>
+          <p>Type a message and watch it transform.</p>
+        </div>
+        <div class="container2">
+          <input id="smallInput" type="text" placeholder="Type something..." />
+          <button id="smallBtn">Scramble</button>
+          <p id="smallOutput" role="status"></p>
+        </div>
+      </section>
+
+      <!-- Section for the click counter -->
+      <section class="counter-panel">
+        <div class="panel-header">
+          <h2>Click Counter</h2>
+          <p>Track interactions with a clean, modern counter.</p>
+        </div>
+        <div class="counter-actions">
+          <button id="counterBtn">Count</button>
+          <button id="resetBtn">Reset</button>
+        </div>
+        <p id="counterOutput" aria-live="polite">Count: 0</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
